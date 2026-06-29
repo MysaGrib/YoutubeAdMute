@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">YtAdMute</string>
+    <string name="service_description">Tato služba automaticky ztlumí zvuk, pokud se v YouTube aplikaci spustí reklama.</string>
+</resources>
