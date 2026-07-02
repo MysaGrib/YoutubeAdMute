@@ -2,8 +2,6 @@
 
 A very simple Android application that automatically mutes your media volume when a YouTube advertisement starts playing and restores it once the ad ends.
 
----
-
 # ❗ Disclaimer
 This app is pre-configured specifically for the **Czech language**. To adapt the application to your preferred language, simply edit the list of trigger words in `AdMuteService.kt` and replace them with the text that appears on your screen when a YouTube ad shows up.
 
